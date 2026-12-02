@@ -1,0 +1,38 @@
+{
+  "app_name": "电脑救星 · 第三方 SeaWork 驱动",
+  "fingerprint": "1752440B",
+  "version": "v1.7.100-djx",
+  "channel": "direct",
+  "cloud_pay": false,
+  "plans": {
+    "djx_std_buyout": {
+      "tier": 1,
+      "name": "基础版·买断",
+      "fee_cents": 1190,
+      "fee_list": 1990,
+      "exp_days": 0,
+      "device_bound": false,
+      "online": true
+    },
+    "djx_pro_buyout": {
+      "tier": 2,
+      "name": "高级版·买断",
+      "fee_cents": 1990,
+      "fee_list": 2990,
+      "exp_days": 0,
+      "device_bound": false,
+      "online": true
+    },
+    "djx_pro_upgrade": {
+      "tier": 2,
+      "name": "基础版→高级版 升级",
+      "fee_cents": 800,
+      "fee_list": 800,
+      "exp_days": 0,
+      "device_bound": false,
+      "online": true,
+      "upgrade": true
+    }
+  },
+  "migrate_parallel": 3
+}
